@@ -1,0 +1,12 @@
+<view class="header">我的位置</view>
+<map id="map" longitude="123.40345" latitude="41.68227" scale="14" markers="{{markers}}">
+</map>
+
+<view class="header">联系客服</view>
+<view class="flexbox">
+  <view class="item">
+    <view class="left">
+      <button type="primary" open-type="contact" bindcontact="handleContact" session-from="sessionFrom">联系客服</button>
+    </view>
+  </view>
+</view>

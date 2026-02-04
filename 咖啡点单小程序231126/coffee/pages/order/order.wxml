@@ -1,0 +1,8 @@
+<view class="flexbox" wx:for="{{list}}" wx:key="*this">
+  <image mode="widthFix" class="cover" src="{{item.cover}}"></image>
+  <view class="title">
+    <view>{{item.title}}</view>
+    <view>￥{{item.price}}</view>
+  </view>
+  <button type="primary" size="mini">评价</button>
+</view>

@@ -1,0 +1,26 @@
+page {
+  background-color: #eee;
+}
+
+map{
+  width: 100%;
+  height: 600rpx;
+}
+
+
+.left {
+  flex: 1;
+  /*占用所有剩余空间*/
+}
+
+.flexbox {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.header {
+  line-height: 100rpx;
+  text-align: center;
+  font-weight: bold;
+}

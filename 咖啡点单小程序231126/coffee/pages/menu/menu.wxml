@@ -1,0 +1,59 @@
+<view class="header">必喝爆款</view>
+<view class="flexbox">
+  <view class="item" wx:for="{{list1}}">
+    <image mode="widthFix" src="{{item.cover}}"></image>
+    <view class="bottom">
+      <view class="left">
+        <view class="title">{{item.title}}</view>
+        <view class="desc">新人价</view>
+        <view class="price">￥{{item.price}}<text class="old" bindtap="order">￥29</text></view>
+      </view>
+      <view class="add" data-item="{{item}}" bindtap="order">+</view>
+    </view>
+  </view>
+</view>
+
+<view class="header">大师咖啡</view>
+<view class="flexbox">
+  <view class="item" wx:for="{{list2}}">
+    <image mode="widthFix" src="{{item.cover}}"></image>
+    <view class="bottom">
+      <view class="left">
+        <view class="title">{{item.title}}</view>
+        <view class="desc">新人价</view>
+        <view class="price">￥{{item.price}}<text class="old" bindtap="order">￥29</text></view>
+      </view>
+      <view class="add" data-item="{{item}}" bindtap="order">+</view>
+    </view>
+  </view>
+</view>
+
+<view class="header">季节限定</view>
+<view class="flexbox">
+  <view class="item" wx:for="{{list3}}">
+    <image mode="widthFix" src="{{item.cover}}"></image>
+    <view class="bottom">
+      <view class="left">
+        <view class="title">{{item.title}}</view>
+        <view class="desc">新人价</view>
+        <view class="price">￥{{item.price}}<text class="old" bindtap="order">￥29</text></view>
+      </view>
+      <view class="add" data-item="{{item}}" bindtap="order">+</view>
+    </view>
+  </view>
+</view>
+
+<view class="header">无咖啡因</view>
+<view class="flexbox">
+  <view class="item" wx:for="{{list4}}">
+    <image mode="widthFix" src="{{item.cover}}"></image>
+    <view class="bottom">
+      <view class="left">
+        <view class="title">{{item.title}}</view>
+        <view class="desc">新人价</view>
+        <view class="price">￥{{item.price}}<text class="old" bindtap="order">￥29</text></view>
+      </view>
+      <view class="add" data-item="{{item}}" bindtap="order">+</view>
+    </view>
+  </view>
+</view>
